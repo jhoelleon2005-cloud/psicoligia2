@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Clínica Áurea Psicología</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <style>
+    :root{
+      --bg:#f6f7fb; --card:#ffffff; --accent:#6c63ff; --muted:#6b7280; --radius:14px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#ffffff);color:#111827}
+    .container{max-width:1100px;margin:48px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#9b8cff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+    nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:28px}
+    .card{background:var(--card);border-radius:var(--radius);padding:28px;box-shadow:0 6px 24px rgba(15,23,42,0.06)}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin-top:10px}
+    .cta{margin-top:18px;display:flex;gap:12px}
+    .btn{padding:12px 18px;border-radius:12px;border:0;font-weight:700;cursor:pointer}
+    .btn-primary{background:var(--accent);color:white}
+    .btn-ghost{background:transparent;border:1px solid #e6e7ee;color:var(--muted)}
+    .hero-image{width:100%;height:100%;border-radius:12px;object-fit:cover}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+    .service h3{margin:8px 0 4px}
+    .service{padding:18px;border-radius:12px;background:linear-gradient(180deg,#ffffff, #fbfbff);border:1px solid #f0f0fa}
+    .about{display:flex;gap:24px;margin-top:36px}
+    .about img{width:360px;height:260px;border-radius:12px;object-fit:cover}
+    .team{display:flex;gap:12px;margin-top:18px}
+    .member{background:var(--card);padding:14px;border-radius:12px;flex:1;text-align:center}
+    footer{margin-top:40px;padding:20px 0;border-top:1px solid #eef0fb;color:var(--muted);text-align:center}
+    .social{display:flex;justify-content:center;gap:20px;margin-top:10px;font-size:24px}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:#eef2ff;color:var(--accent);font-weight:700}
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.services{grid-template-columns:1fr 1fr}.about{flex-direction:column}.hero-image{height:260px}.container{margin:20px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">A</div>
+        <div>
+          <div style="font-weight:700">Clínica Áurea</div>
+          <div style="font-size:12px;color:var(--muted)">Psicología & Bienestar</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="card">
+          <h1>Atención psicológica cercana y profesional</h1>
+          <p class="lead">En Clínica Áurea ofrecemos terapia individual y grupal, apoyo en gestión emocional y programas de bienestar para empresas.</p>
+          <div class="cta">
+            <button class="btn btn-primary">Pedir cita</button>
+            <button class="btn btn-ghost">Conócenos</button>
+          </div>
+        </div>
+      </div>
+      <aside>
+        <img class="hero-image card" src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=80" alt="Sesión de terapia - ejemplo">
+      </aside>
+    </section>
+
+    <section id="servicios" class="services">
+      <div class="service card"><h3>Terapia individual</h3><div style="color:var(--muted);font-size:14px">Acompañamiento personalizado para ansiedad y depresión.</div></div>
+      <div class="service card"><h3>Terapia de pareja</h3><div style="color:var(--muted);font-size:14px">Comunicación y conexión emocional.</div></div>
+      <div class="service card"><h3>Programas corporativos</h3><div style="color:var(--muted);font-size:14px">Bienestar y gestión del estrés en empresas.</div></div>
+      <div class="service card"><h3>Terapia virtual</h3><div style="color:var(--muted);font-size:14px">Sesiones en línea con profesionales certificados, desde la comodidad de tu hogar.</div></div>
+    </section>
+
+    <section id="equipo" style="margin-top:30px">
+      <h2>Equipo</h2>
+      <div class="team">
+        <div class="member card">
+          <img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?q=80&w=800&auto=format&fit=crop" alt="Psicóloga ejemplo" style="width:80px;height:80px;border-radius:50%;object-fit:cover;margin:0 auto;display:block">
+          <div style="font-weight:700;margin-top:10px">Dra. Nara Camilo</div>
+          <div style="color:var(--muted);font-size:13px">Psicóloga clínica</div>
+        </div>
+        <div class="member card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=800&auto=format&fit=crop" alt="Psicólogo ejemplo" style="width:80px;height:80px;border-radius:50%;object-fit:cover;margin:0 auto;display:block">
+          <div style="font-weight:700;margin-top:10px">Dr. Javier Ruiz</div>
+          <div style="color:var(--muted);font-size:13px">Terapia cognitivo-conductual</div>
+        </div>
+        <div class="member card">
+          <img src="https://images.unsplash.com/photo-1531123414780-f0b6f8b9f8a2?q=80&w=800&auto=format&fit=crop" alt="Psicóloga virtual" style="width:80px;height:80px;border-radius:50%;object-fit:cover;margin:0 auto;display:block">
+          <div style="font-weight:700;margin-top:10px">Dra. Laura Méndez</div>
+          <div style="color:var(--muted);font-size:13px">Especialista en terapia online</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" style="margin-top:30px">
+      <div class="card">
+        <h2>Contacto</h2>
+        <p style="color:var(--muted)">Dirección (ejemplo): Calle Falsa 123, Ciudad · Tel: +34 600 000 000 · Email: hola@clinicaaurea.example</p>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <span class="badge">Clínica Áurea</span>
+        <div style="font-size:13px;margin-top:6px">Ejemplo de sitio web - sin fines reales</div>
+      </div>
+      <div class="social">
+        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
